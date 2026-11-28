@@ -3,31 +3,33 @@
     <channel>
         <title>Dynamic Island</title>
         <item>
-            <title>0.4.3</title>
-            <pubDate>Fri, 27 Nov 2026 21:26:01 +0100</pubDate>
+            <title>0.5.0</title>
+            <pubDate>Sun, 29 Nov 2026 00:39:05 +0100</pubDate>
             <link>https://github.com/slashson/dynamic-island-releases/releases</link>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Dynamic Island 0.4.3
+            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.0
 
 ## Что нового
 
-- **Fn / 🌐 меняет язык через остров и на новых Mac.** Если в Системных настройках → Клавиатура никто ни разу не трогал «Нажатие клавиши 🌐», macOS сама решает, что делает Fn: с тремя и больше раскладками - меняет язык. Остров такую незаданную настройку раньше не трогал, поэтому по Fn сначала вылезал список раскладок macOS посреди экрана, а баннер на острове приходил только после. Теперь остров спрашивает у macOS, что на самом деле делает Fn, и переключает язык сам, без списка macOS.
+- **Новое имя - Overhead.** Так он теперь называется в меню, в настройках и в окне обновления. В «Программах» обновлённое приложение останется под старым именем «Dynamic Island» - так и должно быть, переименовывать не нужно.
+- **Вопросы Claude на iPhone (бета).** Настройки… → iPhone или «Подключить iPhone…» в меню острова. Наведи камеру iPhone на QR-код и открой ссылку в Safari. Там нажми «Поделиться» → «На экран «Домой»», открой Overhead с экрана «Домой» и отсканируй код ещё раз, уже в нём. Потом разреши уведомления. Вопросы, разрешения и планы Claude приходят пушем, ответить можно прямо с телефона. Кто ответил первым, остров или телефон, тот и ответил. Нужна iOS 16.4 или новее. Вопросы и ответы шифруются на Mac и на телефоне, сервер посередине прочитать их не может.
+- **Остров на всех экранах.** Если подключён второй монитор, остров появится и на нём: там нет выреза, поэтому он выглядит как капсула у верхнего края. Отвечает тот остров, на который навёл курсор, остальные показывают то же самое в свёрнутом виде. Выключить остров на любом экране: Настройки… → Основные → Экран. Прежний выбор «Вырез / Главный экран» не переносится. С внешним монитором это пока почти не проверено - если что-то не так, напиши.
 
 ## Ставишь впервые
 
 Нужен MacBook с вырезом (Apple Silicon), macOS 14 или новее. Проверено пока только на macOS 27.
 
-1. Скачай `DynamicIsland-0.4.3.zip` ниже, распакуй и перетащи «Dynamic Island» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
+1. Скачай `Overhead-0.5.0.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
 2. Открой его. macOS скажет, что не может проверить приложение - у него пока нет подписи Apple. Нажми «Готово», открой Системные настройки → Конфиденциальность и безопасность и внизу нажми «Всё равно открыть». Так нужно сделать один раз.
 3. Разреши то, о чём спросит macOS:
    - **Универсальный доступ** - чтобы громкость и яркость показывал остров, а не системное окно (и чтобы язык по Fn переключал остров);
    - **Bluetooth** - баннеры наушников и их заряд;
    - **Запись системного звука** - полоски справа от музыки идут за звуком. Звук не записывается и никуда не отправляется.
 
-Значок острова появится в строке меню: там «Настройки…», пауза и выход.
+Значок острова появится в строке меню: там «Настройки…», «Подключить iPhone…», пауза и выход.
 
 **Claude Code:** Настройки… → Claude Code → «Подключить». Остров добавит свои хуки в `~/.claude/settings.json` (чужие не тронет) и начнёт показывать вопросы, разрешения и планы.
 
@@ -35,7 +37,7 @@
 
 Если что-то не так, напиши и приложи файл `~/Library/Logs/DynamicIsland.log` - в нём нет названий треков и имён устройств.
 ]]></description>
-            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.4.3/DynamicIsland-0.4.3.zip" length="4315007" type="application/octet-stream" sparkle:edSignature="tR/FOxtX8aBxzJJHj/FnoPm+Q4TGfY1ByzpeMdWGGMrI2ALSb/uOBhPE6pIIM3KLdZGGw/OCe7xUN4oBmzSWBQ=="/>
+            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.0/Overhead-0.5.0.zip" length="4138998" type="application/octet-stream" sparkle:edSignature="9raHjaW2nzCfmpHb/tr0YWryJjtIMllH+QxY3cnYRDEYMT2n8cHvJEm989O2r+JxpBcgqrvoeWFaMYMk2HJ0AA=="/>
         </item>
     </channel>
 </rss>
