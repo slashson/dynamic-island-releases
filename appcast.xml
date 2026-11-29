@@ -3,14 +3,14 @@
     <channel>
         <title>Dynamic Island</title>
         <item>
-            <title>0.6.0</title>
-            <pubDate>Sun, 29 Nov 2026 13:08:09 +0100</pubDate>
+            <title>0.5.1</title>
+            <pubDate>Sun, 29 Nov 2026 15:48:58 +0100</pubDate>
             <link>https://github.com/slashson/dynamic-island-releases/releases</link>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Overhead 0.6.0
+            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.1
 
 ## Что нового
 
@@ -21,7 +21,7 @@
 
 Нужен MacBook с вырезом (Apple Silicon), macOS 14 или новее. Проверено пока только на macOS 27.
 
-1. Скачай `Overhead-0.6.0.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
+1. Скачай `Overhead-0.5.1.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
 2. Открой его. macOS скажет, что не может проверить приложение - у него пока нет подписи Apple. Нажми «Готово», открой Системные настройки → Конфиденциальность и безопасность и внизу нажми «Всё равно открыть». Так нужно сделать один раз.
 3. Разреши то, о чём спросит macOS:
    - **Универсальный доступ** - чтобы громкость и яркость показывал остров, а не системное окно (и чтобы язык по Fn переключал остров);
@@ -38,7 +38,7 @@
 
 Если что-то не так, напиши и приложи файл `~/Library/Logs/DynamicIsland.log` - в нём нет названий треков и имён устройств.
 ]]></description>
-            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.6.0/Overhead-0.6.0.zip" length="4254442" type="application/octet-stream" sparkle:edSignature="Hj6zrCb0kdoWM9aRbojb1Yr/+jwZnLBi4qVrIsSUy7svgJ6JmR22bWozSC76vbp2/Kh3tKnZXq+C+n4i6s2HDg=="/>
+            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.1/Overhead-0.5.1.zip" length="4254446" type="application/octet-stream" sparkle:edSignature="iZN64G3fxG3lshqD9gDH8/77AEdtRoyUiVcByzVwBJE+HA9XpzXuoQ8HjDyzsyugrie4YiLrtNa2l/UqdM43BQ=="/>
         </item>
     </channel>
 </rss>
