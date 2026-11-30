@@ -1,27 +1,27 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Dynamic Island</title>
+        <title>Overhead</title>
         <item>
-            <title>0.5.1</title>
-            <pubDate>Sun, 29 Nov 2026 15:48:58 +0100</pubDate>
+            <title>0.5.2</title>
+            <pubDate>Mon, 30 Nov 2026 22:15:04 +0100</pubDate>
             <link>https://github.com/slashson/dynamic-island-releases/releases</link>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.1
+            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.2
 
 ## Что нового
 
-- **Агенты Claude.** Когда Claude запускает агентов, остров говорит, когда каждый из них закончил: карточка с кольцом справа - сколько агентов из скольких уже готовы. Наведи на значок - под ним задача последнего агента; наведи на кольцо - список агентов. Нажми на остров - откроется, что сделал каждый: сколько файлов прочитал, сколько было поисков и команд, его ответ и файлы ссылками. Выключить: Настройки… → Claude Code → «Агент закончил».
-- **Overhead на iPhone: разделы внизу.** «Ждут тебя» - вопросы и разрешения Claude, как раньше. «Готово» - чаты, где Claude закончил, с его последним ответом. «Все чаты» - все чаты по проектам и что в каждом происходит. Телефон спрашивает их у острова, поэтому Mac должен быть включён. Остров знает только те чаты, в которых Claude что-то делал после запуска острова. Само приложение на телефоне уже обновилось - закрой его и открой заново.
+- **Остров меньше растёт под курсором.** Когда наводишь на остров, он увеличивается вдвое меньше, чем раньше: обложка, значки и строка снизу стали компактнее. Так у всех видов - музыка, Claude, громкость и яркость, раскладка, батарея, наушники. Открытые окна (плеер, ответы и вопросы Claude) не изменились. Картинки в Настройках тоже обновлены.
+- **Пустой вырез тянется к курсору.** Когда на острове ничего нет и ты подводишь мышь к вырезу, он чуть вытягивается в её сторону - как будто притягивается. Ведёшь курсор вдоль выреза - он тянется следом.
 
 ## Ставишь впервые
 
 Нужен MacBook с вырезом (Apple Silicon), macOS 14 или новее. Проверено пока только на macOS 27.
 
-1. Скачай `Overhead-0.5.1.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
+1. Скачай `Overhead-0.5.2.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
 2. Открой его. macOS скажет, что не может проверить приложение - у него пока нет подписи Apple. Нажми «Готово», открой Системные настройки → Конфиденциальность и безопасность и внизу нажми «Всё равно открыть». Так нужно сделать один раз.
 3. Разреши то, о чём спросит macOS:
    - **Универсальный доступ** - чтобы громкость и яркость показывал остров, а не системное окно (и чтобы язык по Fn переключал остров);
@@ -38,7 +38,7 @@
 
 Если что-то не так, напиши и приложи файл `~/Library/Logs/DynamicIsland.log` - в нём нет названий треков и имён устройств.
 ]]></description>
-            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.1/Overhead-0.5.1.zip" length="4254446" type="application/octet-stream" sparkle:edSignature="iZN64G3fxG3lshqD9gDH8/77AEdtRoyUiVcByzVwBJE+HA9XpzXuoQ8HjDyzsyugrie4YiLrtNa2l/UqdM43BQ=="/>
+            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.2/Overhead-0.5.2.zip" length="4247240" type="application/octet-stream" sparkle:edSignature="WxN1hbMD05RBgs2JyCEiZ72hHGLJoH7C/zvYOYz8ZfOQrkuhI2Xjm4Vlp+SN+Wt9m7nR7xY/uKZozqNGrx6wBg=="/>
         </item>
     </channel>
 </rss>
