@@ -3,25 +3,24 @@
     <channel>
         <title>Overhead</title>
         <item>
-            <title>0.5.2</title>
-            <pubDate>Mon, 30 Nov 2026 22:15:04 +0100</pubDate>
+            <title>0.5.3</title>
+            <pubDate>Tue, 01 Dec 2026 15:30:51 +0100</pubDate>
             <link>https://github.com/slashson/dynamic-island-releases/releases</link>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.2
+            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.3
 
 ## Что нового
 
-- **Остров меньше растёт под курсором.** Когда наводишь на остров, он увеличивается вдвое меньше, чем раньше: обложка, значки и строка снизу стали компактнее. Так у всех видов - музыка, Claude, громкость и яркость, раскладка, батарея, наушники. Открытые окна (плеер, ответы и вопросы Claude) не изменились. Картинки в Настройках тоже обновлены.
-- **Пустой вырез тянется к курсору.** Когда на острове ничего нет и ты подводишь мышь к вырезу, он чуть вытягивается в её сторону - как будто притягивается. Ведёшь курсор вдоль выреза - он тянется следом.
+- **Музыка больше не пропадает, когда играют два приложения.** macOS иногда считает «текущим» приложение, которое уже молчит: например, «Музыка» на паузе, а ролик на YouTube в Chrome играет, или вкладку с роликом закрыли, а «Музыка» играет дальше. Раньше остров в таких случаях показывал не то или вообще убирал музыку. Теперь он показывает то, что на самом деле звучит, и кнопки (пауза, следующий трек, перемотка) управляют именно им.
 
 ## Ставишь впервые
 
 Нужен MacBook с вырезом (Apple Silicon), macOS 14 или новее. Проверено пока только на macOS 27.
 
-1. Скачай `Overhead-0.5.2.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
+1. Скачай `Overhead-0.5.3.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
 2. Открой его. macOS скажет, что не может проверить приложение - у него пока нет подписи Apple. Нажми «Готово», открой Системные настройки → Конфиденциальность и безопасность и внизу нажми «Всё равно открыть». Так нужно сделать один раз.
 3. Разреши то, о чём спросит macOS:
    - **Универсальный доступ** - чтобы громкость и яркость показывал остров, а не системное окно (и чтобы язык по Fn переключал остров);
@@ -38,7 +37,7 @@
 
 Если что-то не так, напиши и приложи файл `~/Library/Logs/DynamicIsland.log` - в нём нет названий треков и имён устройств.
 ]]></description>
-            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.2/Overhead-0.5.2.zip" length="4247240" type="application/octet-stream" sparkle:edSignature="WxN1hbMD05RBgs2JyCEiZ72hHGLJoH7C/zvYOYz8ZfOQrkuhI2Xjm4Vlp+SN+Wt9m7nR7xY/uKZozqNGrx6wBg=="/>
+            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.3/Overhead-0.5.3.zip" length="4259840" type="application/octet-stream" sparkle:edSignature="HLJxfUcWOi1nnAtf34f7olNJfhHE95D2065uMhgubYjqSetDCUqlRUge87ucsBBIhr+TSBaBu/Mewbw5GaHrBQ=="/>
         </item>
     </channel>
 </rss>
