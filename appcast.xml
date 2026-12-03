@@ -3,27 +3,24 @@
     <channel>
         <title>Overhead</title>
         <item>
-            <title>0.5.4</title>
-            <pubDate>Wed, 02 Dec 2026 22:41:59 +0100</pubDate>
+            <title>0.5.5</title>
+            <pubDate>Thu, 03 Dec 2026 01:53:29 +0100</pubDate>
             <link>https://github.com/slashson/dynamic-island-releases/releases</link>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.4
+            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.5
 
 ## Что нового
 
-- **Вопросы Claude листаются «на резинке».** Когда листаешь шаги вопроса двумя пальцами, панель чуть тянется вслед за пальцами, а отпустишь - пружиной встаёт на место. На первом и последнем вопросе она тянется совсем чуть-чуть: дальше листать некуда.
-- **Клик по «Готово» ведёт в чат.** Когда Claude закончил, нажми в любое место свёрнутого острова - откроется его чат. Ответ прямо на острове, как и раньше, открывается двумя пальцами вниз.
-- **Остров двигается мягче.** Закрываясь, он больше не ныряет под вырез на пару пикселей, а содержимое меняется плавно, через лёгкое размытие. Громкость и яркость появляются и уходят спокойнее.
-- **Исправлено:** открытый запрос Claude иногда обрезался снизу, и поле «Tell Claude what to do instead…» было не видно.
+- **Исправлено:** открытый запрос Claude снова иногда обрезался снизу - когда команда длинная и под ней строка «… N more lines». Поле «Tell Claude what to do instead…» и Done теперь всегда видны целиком.
 
 ## Ставишь впервые
 
 Нужен MacBook с вырезом (Apple Silicon), macOS 14 или новее. Проверено пока только на macOS 27.
 
-1. Скачай `Overhead-0.5.4.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
+1. Скачай `Overhead-0.5.5.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
 2. Открой его. macOS скажет, что не может проверить приложение - у него пока нет подписи Apple. Нажми «Готово», открой Системные настройки → Конфиденциальность и безопасность и внизу нажми «Всё равно открыть». Так нужно сделать один раз.
 3. Разреши то, о чём спросит macOS:
    - **Универсальный доступ** - чтобы громкость и яркость показывал остров, а не системное окно (и чтобы язык по Fn переключал остров);
@@ -40,7 +37,7 @@
 
 Если что-то не так, напиши и приложи файл `~/Library/Logs/DynamicIsland.log` - в нём нет названий треков и имён устройств.
 ]]></description>
-            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.4/Overhead-0.5.4.zip" length="4266301" type="application/octet-stream" sparkle:edSignature="faohKxhxbjvO+RNFYw3zq9mUPa0WPcCmC0LNw5b7MvsUDuW2iEWl7pKLtNXZaZ6VlRAvVI3FdaelGsVQurzHBA=="/>
+            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.5/Overhead-0.5.5.zip" length="4262971" type="application/octet-stream" sparkle:edSignature="XOMnw0mQfxfvJs8ziKSqFNgWdGIRRYZZG4gQ5Q6tbWM8lHmOWDrEgsNMQj0gvFvK6HL08Y7Fjh7cTsZWJadJDw=="/>
         </item>
     </channel>
 </rss>
