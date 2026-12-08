@@ -3,24 +3,30 @@
     <channel>
         <title>Overhead</title>
         <item>
-            <title>0.5.5</title>
-            <pubDate>Thu, 03 Dec 2026 01:53:29 +0100</pubDate>
+            <title>0.5.5.1</title>
+            <pubDate>Tue, 08 Dec 2026 22:48:52 +0100</pubDate>
             <link>https://github.com/slashson/dynamic-island-releases/releases</link>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.5.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.5
+            <description sparkle:format="markdown"><![CDATA[# Overhead 0.5.5.1
 
 ## Что нового
 
-- **Исправлено:** открытый запрос Claude снова иногда обрезался снизу - когда команда длинная и под ней строка «… N more lines». Поле «Tell Claude what to do instead…» и Done теперь всегда видны целиком.
+- **Остров не подтормаживает.** Раз в полсекунды остров спрашивал систему, кто сейчас играет звук, и на это время замирал - анимации дёргались. Теперь это идёт в стороне, и всё двигается плавно.
+- **Громкость и яркость выезжают из выреза.** Значок едет с левым краем острова, полоска - с правым, и так же уезжают обратно в вырез.
+- **Баннеры уезжают в вырез.** Раскладка, Caps Lock, наушники, батарея больше не моргают, когда уходят, а прячутся под вырез. Висят они теперь 0,7 секунды вместо секунды.
+- **Смена языка анимирована.** Если переключаешь раскладку несколько раз подряд, «RU» уходит вверх, а «EN» поднимается снизу.
+- **Скругления под твой вырез.** Углы острова теперь в пропорции к вырезу твоего Mac, и низ в покое скруглён чуть меньше - остров не выглядит слишком круглым.
+- **Экран без выреза:** на внешнем мониторе остров теперь капсула внутри строки меню, а не под ней.
+- **Исправлено:** панель «Allow this bash command?» с длинной командой иногда обрезалась снизу, и поле «Tell Claude what to do instead…» было видно наполовину.
 
 ## Ставишь впервые
 
 Нужен MacBook с вырезом (Apple Silicon), macOS 14 или новее. Проверено пока только на macOS 27.
 
-1. Скачай `Overhead-0.5.5.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
+1. Скачай `Overhead-0.5.5.1.zip` ниже, распакуй и перетащи «Overhead» в «Программы». Запускать из «Загрузок» не надо: оттуда приложение не сможет обновляться.
 2. Открой его. macOS скажет, что не может проверить приложение - у него пока нет подписи Apple. Нажми «Готово», открой Системные настройки → Конфиденциальность и безопасность и внизу нажми «Всё равно открыть». Так нужно сделать один раз.
 3. Разреши то, о чём спросит macOS:
    - **Универсальный доступ** - чтобы громкость и яркость показывал остров, а не системное окно (и чтобы язык по Fn переключал остров);
@@ -37,7 +43,7 @@
 
 Если что-то не так, напиши и приложи файл `~/Library/Logs/DynamicIsland.log` - в нём нет названий треков и имён устройств.
 ]]></description>
-            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.5/Overhead-0.5.5.zip" length="4262971" type="application/octet-stream" sparkle:edSignature="XOMnw0mQfxfvJs8ziKSqFNgWdGIRRYZZG4gQ5Q6tbWM8lHmOWDrEgsNMQj0gvFvK6HL08Y7Fjh7cTsZWJadJDw=="/>
+            <enclosure url="https://github.com/slashson/dynamic-island-releases/releases/download/v0.5.5.1/Overhead-0.5.5.1.zip" length="4307297" type="application/octet-stream" sparkle:edSignature="KhGBZ4lxXihSsoMtRA+CRZSPLkrWIV2+oh2z6LKG0nLAmKLETnGR249ZgHE2C4cqEQxY0IDY/V3a478lmGz8Cg=="/>
         </item>
     </channel>
 </rss>
